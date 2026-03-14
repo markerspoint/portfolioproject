@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mark Ian — Web Developer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">Mark Ian<span>.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-2"><a class="nav-link nav-cta" href="#contact">Hire Me</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="hero-glow"></div>
+        <div class="container position-relative">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="available-badge">
+                        <span class="dot"></span> Available for new projects
+                    </div>
+                    <h1>
+                        <span class="line-outline">Building</span>
+                        <span class="line-accent">Digital</span>
+                        Experiences.
+                    </h1>
+                    <p class="hero-desc">
+                        I'm a full-stack web developer who turns ideas into fast, beautiful, and scalable web products.
+                        From landing pages to complex web apps — let's build something great together.
+                    </p>
+                    <div class="hero-btns d-flex flex-wrap gap-3">
+                        <a href="#work" class="btn-acid">View My Work</a>
+                        <a href="#contact" class="btn-outline-white">Let's Talk →</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-stats row g-4 mt-2">
+                <div class="col-6 col-md-3">
+                    <div class="stat-num">5<span>+</span></div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-num">60<span>+</span></div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-num">40<span>+</span></div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="col-6 col-md-3">
+                    <div class="stat-num">99<span>%</span></div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <span>React</span><span class="sep">✦</span><span>Next.js</span><span
+                class="sep">✦</span><span>Node.js</span><span class="sep">✦</span><span>TypeScript</span><span
+                class="sep">✦</span><span>Tailwind CSS</span><span class="sep">✦</span><span>PostgreSQL</span><span
+                class="sep">✦</span><span>MongoDB</span><span class="sep">✦</span><span>REST APIs</span><span
+                class="sep">✦</span><span>Figma to Code</span><span class="sep">✦</span><span>AWS Deployment</span><span
+                class="sep">✦</span>
+            <span>React</span><span class="sep">✦</span><span>Next.js</span><span
+                class="sep">✦</span><span>Node.js</span><span class="sep">✦</span><span>TypeScript</span><span
+                class="sep">✦</span><span>Tailwind CSS</span><span class="sep">✦</span><span>PostgreSQL</span><span
+                class="sep">✦</span><span>MongoDB</span><span class="sep">✦</span><span>REST APIs</span><span
+                class="sep">✦</span><span>Figma to Code</span><span class="sep">✦</span><span>AWS Deployment</span><span
+                class="sep">✦</span>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6 fade-in">
+                    <p class="eyebrow">What I Do</p>
+                    <h2 class="section-title">Services built<br>for results.</h2>
+                </div>
+                <div class="col-lg-5 offset-lg-1 d-flex align-items-end fade-in">
+                    <p style="color:var(--muted); font-size:0.95rem; line-height:1.75;">Every project starts with
+                        understanding your goals. I craft clean, performant solutions that look great and work
+                        flawlessly.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="service-card">
+                        <span class="service-icon"><i class="bi bi-display"></i></span>
+                        <h3>Frontend Development</h3>
+                        <p>Pixel-perfect, responsive interfaces that perform across all devices. Built with modern
+                            frameworks and obsessive attention to detail.</p>
+                        <div class="service-tags"><span class="stag">React</span><span class="stag">Next.js</span><span
+                                class="stag">Tailwind</span></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="service-card">
+                        <span class="service-icon"><i class="bi bi-gear"></i></span>
+                        <h3>Backend Development</h3>
+                        <p>Robust, scalable APIs and server-side logic. From simple REST endpoints to complex
+                            microservices architectures.</p>
+                        <div class="service-tags"><span class="stag">Node.js</span><span
+                                class="stag">Express</span><span class="stag">PostgreSQL</span></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="service-card">
+                        <span class="service-icon"><i class="bi bi-palette"></i></span>
+                        <h3>UI/UX to Code</h3>
+                        <p>Hand me a Figma file and I'll deliver a live, production-ready site. I speak both design and
+                            developer.</p>
+                        <div class="service-tags"><span class="stag">Figma</span><span class="stag">Framer</span><span
+                                class="stag">CSS</span></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="service-card">
+                        <span class="service-icon"><i class="bi bi-cart3"></i></span>
+                        <h3>E-Commerce Solutions</h3>
+                        <p>Custom storefronts that convert. Fast load times, secure checkout, and seamless product
+                            management.</p>
+                        <div class="service-tags"><span class="stag">Shopify</span><span
+                                class="stag">WooCommerce</span><span class="stag">Stripe</span></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="service-card">
+                        <span class="service-icon"><i class="bi bi-rocket-takeoff"></i></span>
+                        <h3>Performance & SEO</h3>
+                        <p>Audit and optimize your existing site for faster Core Web Vitals, better rankings, and
+                            happier users.</p>
+                        <div class="service-tags"><span class="stag">Lighthouse</span><span class="stag">SEO</span><span
+                                class="stag">Analytics</span></div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="service-card">
+                        <span class="service-icon"><i class="bi bi-tools"></i></span>
+                        <h3>Maintenance & Support</h3>
+                        <p>Ongoing support plans to keep your site updated, secure, and running smoothly. I'm your dev
+                            on call.</p>
+                        <div class="service-tags"><span class="stag">Updates</span><span
+                                class="stag">Security</span><span class="stag">Monitoring</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-5 fade-in">
+                    <p class="eyebrow">How It Works</p>
+                    <h2 class="section-title">Simple process.<br>Real results.</h2>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="process-step fade-in">
+                        <div class="step-num">01</div>
+                        <div class="step-content">
+                            <h4>Discovery Call</h4>
+                            <p>We hop on a 30-minute call to discuss your project, goals, timeline, and budget. No
+                                jargon — just a real conversation about what you need.</p>
+                        </div>
+                    </div>
+                    <div class="process-step fade-in">
+                        <div class="step-num">02</div>
+                        <div class="step-content">
+                            <h4>Proposal & Plan</h4>
+                            <p>I send over a detailed scope of work, tech stack recommendation, milestones, and a
+                                fixed-price quote. No surprise invoices.</p>
+                        </div>
+                    </div>
+                    <div class="process-step fade-in">
+                        <div class="step-num">03</div>
+                        <div class="step-content">
+                            <h4>Build & Collaborate</h4>
+                            <p>Regular check-ins and live previews throughout the build so you're never left in the
+                                dark. Feedback loops are baked in.</p>
+                        </div>
+                    </div>
+                    <div class="process-step fade-in">
+                        <div class="step-num">04</div>
+                        <div class="step-content">
+                            <h4>Launch & Handoff</h4>
+                            <p>I handle deployment, testing, and ensure everything is live and fast. You get full
+                                ownership of the code and documentation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work-section" id="work">
+        <div class="container">
+            <div class="row mb-5 align-items-end">
+                <div class="col-lg-6 fade-in">
+                    <p class="eyebrow">Selected Work</p>
+                    <h2 class="section-title">Projects I'm<br>proud of.</h2>
+                </div>
+                <div class="col-lg-4 offset-lg-2 text-lg-end fade-in"><a href="#" class="btn-outline-white"
+                        style="font-size:0.82rem;">View All Work →</a></div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&q=80"
+                            alt="E-Commerce Project" class="project-img" />
+                        <div class="project-body">
+                            <p class="project-category">E-Commerce</p>
+                            <h4>Luminary Store</h4>
+                            <p>A headless Shopify storefront with custom animations and a 98 Lighthouse performance
+                                score.</p>
+                            <a href="#" class="project-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"
+                            alt="SaaS Dashboard" class="project-img" />
+                        <div class="project-body">
+                            <p class="project-category">SaaS Dashboard</p>
+                            <h4>Metrics Pro</h4>
+                            <p>Real-time analytics dashboard for a B2B SaaS startup. Built with React and WebSockets.
+                            </p>
+                            <a href="#" class="project-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80"
+                            alt="Landing Page" class="project-img" />
+                        <div class="project-body">
+                            <p class="project-category">Landing Page</p>
+                            <h4>Orion Launch</h4>
+                            <p>High-converting product launch page. A/B tested to a 12% conversion rate, up from 4%.</p>
+                            <a href="#" class="project-link">View Case Study →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-5 fade-in">
+                    <p class="eyebrow">Client Love</p>
+                    <h2 class="section-title">What people<br>are saying.</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <p class="testimonial-text">"Mark Ian delivered our platform two weeks ahead of schedule and it
+                            looked better than we imagined. Communication was excellent throughout."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">SR</div>
+                            <div>
+                                <div class="author-name">Sarah Reyes</div>
+                                <div class="author-role">Founder, Luminary Co.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <p class="testimonial-text">"The dashboard Mark Ian built has become the core of our product.
+                            Clients constantly compliment how smooth and intuitive it feels."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">JM</div>
+                            <div>
+                                <div class="author-name">James Morales</div>
+                                <div class="author-role">CTO, Metrics Pro</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <p class="testimonial-text">"Best investment we made. Our landing page went from 4% to 12%
+                            conversion in one month. We immediately rehired Mark Ian for our full site."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">KC</div>
+                            <div>
+                                <div class="author-name">Kim Chen</div>
+                                <div class="author-role">Marketing Lead, Orion</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="row mb-5 text-center">
+                <div class="col fade-in">
+                    <p class="eyebrow">Transparent Pricing</p>
+                    <h2 class="section-title">Simple, honest rates.</h2>
+                    <p class="mt-3" style="color:var(--muted); max-width:440px; margin:1rem auto 0; font-size:0.9rem;">
+                        All plans are in Philippine Peso (PHP) and include clean code, full handoff, and post-launch support. No hidden fees.</p>
+                </div>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="pricing-card">
+                        <p class="plan-name">Starter</p>
+                        <div class="plan-price"><sup>&#8369;</sup>45,000</div>
+                        <p class="plan-period">one-time payment</p>
+                        <ul class="plan-features">
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> 5-page website</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Mobile responsive</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Contact form</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Basic SEO setup</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> 2 revisions</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> 7-day delivery</li>
+                        </ul>
+                        <a href="#contact" class="btn-outline-white d-block text-center" style="font-size:0.85rem;">Get
+                            Started</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="pricing-card featured">
+                        <span class="featured-badge">Most Popular</span>
+                        <p class="plan-name">Professional</p>
+                        <div class="plan-price"><sup>&#8369;</sup>140,000</div>
+                        <p class="plan-period">one-time payment</p>
+                        <ul class="plan-features">
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Custom web app / site</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Full-stack development</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> CMS integration</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Advanced SEO & analytics</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Unlimited revisions</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> 30-day support</li>
+                        </ul>
+                        <a href="#contact" class="btn-acid d-block text-center" style="font-size:0.85rem;">Get
+                            Started</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 fade-in">
+                    <div class="pricing-card">
+                        <p class="plan-name">Retainer</p>
+                        <div class="plan-price"><sup>&#8369;</sup>56,000</div>
+                        <p class="plan-period">per month</p>
+                        <ul class="plan-features">
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> 20 hrs/month dev time</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Priority turnaround</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Bug fixes & updates</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Monthly performance report</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Slack access</li>
+                            <li><span class="check"><i class="bi bi-check2-circle"></i></span> Cancel anytime</li>
+                        </ul>
+                        <a href="#contact" class="btn-outline-white d-block text-center" style="font-size:0.85rem;">Get
+                            Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contact">
+        <div class="container position-relative">
+            <p class="eyebrow text-center mb-4 fade-in">Let's Build Together</p>
+            <h2 class="mb-4 fade-in">Got a project<br>in <em>mind?</em></h2>
+            <p class="fade-in"
+                style="color:var(--muted); max-width:440px; margin:0 auto 2.5rem; font-size:0.95rem; line-height:1.7;">
+                I'm currently taking on new clients. Drop me a message and let's talk about turning your idea into
+                something real.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3 fade-in">
+                <a href="mailto:hello@markian.dev" class="btn-acid"
+                    style="font-size:0.95rem; padding:1rem 2.5rem;">hello@markian.dev</a>
+                <a href="#" class="btn-outline-white" style="font-size:0.95rem; padding:1rem 2.5rem;">Book a Call →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+                <div class="footer-brand">Mark Ian<span>.</span></div>
+                <div class="footer-links">
+                    <a href="#services">Services</a>
+                    <a href="#work">Work</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <p class="footer-copy mb-0">© 2026 Mark Ian. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const cursor = document.getElementById('cursor');
+        const follower = document.getElementById('cursorFollower');
+        document.addEventListener('mousemove', e => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+            setTimeout(() => { follower.style.left = e.clientX + 'px'; follower.style.top = e.clientY + 'px'; }, 80);
+        });
+        window.addEventListener('scroll', () => {
+            document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 40);
+        });
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
